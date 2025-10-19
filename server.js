@@ -25,7 +25,7 @@ if(!name || !email || !password){
 }
     console.log("New User Registered ", req.body);
 
-    res.status(200).json.json({ message: 'Registration Succesful!' })
+    res.status(200).json({ message: 'Registration Succesful!' })
 })
 
 // default route
